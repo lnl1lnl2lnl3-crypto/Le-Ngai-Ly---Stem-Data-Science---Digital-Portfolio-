@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me — LÊ NGẢI LY | Digital Portfolio K71 Data Science</title>
+  <meta name="description" content="About Me của Lê Ngải Ly (MSSV: 26000326) — Sinh viên K71 STEM Khoa học dữ liệu, ĐH Khoa học Tự nhiên, ĐHQGHN: hồ sơ cá nhân, mục tiêu học tập, giá trị của Portfolio và hệ sinh thái công cụ." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top" class="page-about">
+
+  <!-- 0. PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">LNL<span>//</span>26</div>
+    <div class="preloader-meta">Lê Ngải Ly — Digital Portfolio • 2026</div>
+  </div>
+
+  <!-- 1. NAVBAR (Giữ nguyên liên kết, About Me đang active) -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-logo">LNL<span>//</span>26</div>
+        <span class="brand-tag">// K71 Data Science</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="index.html" class="nav-item">Trang chủ</a>
+
+        <div class="dropdown">
+          <a href="about.html" class="nav-item active">About Me ▾</a>
+          <div class="dropdown-menu">
+            <a href="#about-identity" class="dropdown-link">
+              <span>01 / Hồ sơ cá nhân</span>
+              <span>↗</span>
+            </a>
+            <a href="#about-goals" class="dropdown-link">
+              <span>02 / Mục tiêu học tập</span>
+              <span>↗</span>
+            </a>
+            <a href="#about-manifesto" class="dropdown-link">
+              <span>03 / Giá trị của Portfolio</span>
+              <span>↗</span>
+            </a>
+            <a href="#about-stack" class="dropdown-link">
+              <span>04 / Hệ sinh thái công cụ</span>
+              <span>↗</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="#about-quotes" class="dropdown-link" style="font-weight: 700;">
+              <span>05 / Trích dẫn yêu thích</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="projects.html" class="nav-item">Dự án (06) ▾</a>
+          <div class="dropdown-menu">
+            <a href="projects/bai-1.html" class="dropdown-link">
+              <span>01 / Quản trị Tệp tin &amp; Thư mục</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-2.html" class="dropdown-link">
+              <span>02 / Khai thác &amp; Đánh giá Học thuật</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-3.html" class="dropdown-link">
+              <span>03 / Kỹ nghệ Prompt (R-C-T-F)</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-4.html" class="dropdown-link">
+              <span>04 / Hợp tác Trực tuyến (Nhóm 3)</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-5.html" class="dropdown-link">
+              <span>05 / AI Tạo sinh Sáng tạo Nội dung</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-6.html" class="dropdown-link">
+              <span>06 / Sử dụng AI Có Trách nhiệm</span>
+              <span>↗</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="projects.html" class="dropdown-link" style="font-weight: 700;">
+              <span>Mở không gian 6 Dự án tổng hợp</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="roadmap.html" class="nav-item">Data Roadmap ▾</a>
+          <div class="dropdown-menu">
+            <a href="roadmap.html#roadmap-step1" class="dropdown-link">
+              <span>01 / Chặng 1: Nền tảng Số &amp; AI</span>
+              <span>↗</span>
+            </a>
+            <a href="roadmap.html#roadmap-step2" class="dropdown-link">
+              <span>02 / Chặng 2: Python &amp; Khai phá EDA</span>
+              <span>↗</span>
+            </a>
+            <a href="roadmap.html#roadmap-step3" class="dropdown-link">
+              <span>03 / Chặng 3: Học máy &amp; NCKH</span>
+              <span>↗</span>
+            </a>
+            <a href="roadmap.html#roadmap-step4" class="dropdown-link">
+              <span>04 / Chặng 4: Ứng dụng &amp; Đạo đức AI</span>
+              <span>↗</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="roadmap.html" class="dropdown-link" style="font-weight: 700;">
+              <span>Mở Data Roadmap</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="summary.html" class="nav-item">Tổng kết</a>
+        <a href="archive.html" class="nav-item">Minh chứng &amp; Tham khảo</a>
+      </nav>
+
+      <a href="#contact" class="btn-flood"><span>Kết nối ↗</span></a>
+    </div>
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </header>
+
+  <main class="main-wrapper">
+
+    <!-- ================= HERO: 4 PANEL ĐỎ • ĐEN • TRẮNG • CAM ================= -->
+    <section class="ab-hero" id="ab-hero" aria-label="Giới thiệu About Me">
+      <a href="#about-identity" class="ab-panel is-red" data-panel="0">
+        <div class="ab-panel-inner">
+          <div class="ab-panel-tag">
+            <span>01 — Hồ sơ cá nhân</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18L18 6M18 6H9M18 6V15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="ab-panel-text">Tư duy định lượng của sinh viên Khoa học Dữ liệu kết hợp cùng thẩm mỹ thiết kế tối giản và kỷ luật nghiên cứu.</p>
+          <div class="ab-media">
+            <div class="ab-img">
+              <img src="assests/image/portrait.webp" alt="Lê Ngải Ly — Hồ sơ cá nhân" onerror="this.style.display='none'" />
+            </div>
+          </div>
+        </div>
+        <div class="ab-hero-heading-wrap">
+          <h1 class="ab-hero-title"><span class="ab-hero-line">About Me</span></h1>
+        </div>
+      </a>
+
+      <a href="#about-goals" class="ab-panel is-ink" data-panel="1">
+        <div class="ab-panel-inner">
+          <div class="ab-panel-tag">
+            <span>02 — Mục tiêu học tập</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18L18 6M18 6H9M18 6V15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="ab-panel-text">Ba giai đoạn phát triển năng lực: vững nền tảng toán – tin, đào sâu mô hình học máy và thực hành AI chuẩn mực.</p>
+          <div class="ab-media">
+            <div class="ab-img">
+              <img src="assests/image/about-02.webp" alt="Không gian nghiên cứu và lập trình" onerror="this.style.display='none'" />
+            </div>
+          </div>
+        </div>
+        <div class="ab-hero-heading-wrap" aria-hidden="true">
+          <div class="ab-hero-title"><span class="ab-hero-line">About Me</span></div>
+        </div>
+      </a>
+
+      <a href="#about-manifesto" class="ab-panel is-paper" data-panel="2">
+        <div class="ab-panel-inner">
+          <div class="ab-panel-tag">
+            <span>03 — Giá trị Portfolio</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18L18 6M18 6H9M18 6V15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="ab-panel-text">Hệ thống hóa sáu học phần thực hành thành một hồ sơ năng lực số minh bạch, có thể kiểm chứng và kế thừa.</p>
+          <div class="ab-media">
+            <div class="ab-img">
+              <img src="assests/image/about-03.webp" alt="Cấu trúc hồ sơ và tài liệu học thuật" onerror="this.style.display='none'" />
+            </div>
+          </div>
+        </div>
+        <div class="ab-hero-heading-wrap" aria-hidden="true">
+          <div class="ab-hero-title"><span class="ab-hero-line">About Me</span></div>
+        </div>
+      </a>
+
+      <a href="#about-stack" class="ab-panel is-orange" data-panel="3">
+        <div class="ab-panel-inner">
+          <div class="ab-panel-tag">
+            <span>04 — Hệ sinh thái công cụ</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18L18 6M18 6H9M18 6V15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="ab-panel-text">Mười sáu công cụ phân tích dữ liệu, khai thác học thuật, AI tạo sinh và cộng tác trực tuyến được vận dụng thực tế.</p>
+          <div class="ab-media">
+            <div class="ab-img">
+              <img src="assests/image/about-04.webp" alt="Hệ sinh thái công cụ số" onerror="this.style.display='none'" />
+            </div>
+          </div>
+        </div>
+        <div class="ab-hero-heading-wrap" aria-hidden="true">
+          <div class="ab-hero-title"><span class="ab-hero-line">About Me</span></div>
+        </div>
+      </a>
+    </section>
+
+    <div class="ab-hero-strip">
+      <svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M6.28 20L2.91 17.84L6.74 12.11H0V7.89H6.74L2.91 2.16L6.28 0L10 6.02L13.72 0L17.09 2.16L13.26 7.89H20V12.11H13.26L17.09 17.84L13.72 20L10 14.04L6.28 20Z" fill="#FFFFFF"/></svg>
+      <span>Dữ liệu không tự cất tiếng — tư duy phân tích giúp <span class="ab-hl">chuyển hóa con số thành tri thức</span></span>
+      <svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M6.28 20L2.91 17.84L6.74 12.11H0V7.89H6.74L2.91 2.16L6.28 0L10 6.02L13.72 0L17.09 2.16L13.26 7.89H20V12.11H13.26L17.09 17.84L13.72 20L10 14.04L6.28 20Z" fill="#FFFFFF"/></svg>
+    </div>
+
+    <div class="ab-anchor-bar">
+      <nav class="ab-anchor-pills" aria-label="Nhảy nhanh tới từng mục">
+        <a href="#about-identity">01 / Hồ sơ</a>
+        <a href="#about-goals">02 / Mục tiêu</a>
+        <a href="#about-manifesto">03 / Portfolio</a>
+        <a href="#about-stack">04 / Công cụ</a>
+        <a href="#about-quotes">05 / Trích dẫn</a>
+      </nav>
+    </div>
+
+    <!-- ================= 01. HỒ SƠ CÁ NHÂN ================= -->
+    <section class="ab-identity" id="about-identity">
+      <div class="ab-id-top">
+        <div class="ab-layer" aria-hidden="true">
+          <div class="ab-ghost" data-ab-x="-0.10" data-ab-y="0.05" style="top:8%;left:4%">Profile</div>
+          <div class="ab-float ab-orb" data-ab-y="0.22" style="width:90px;height:90px;top:38%;right:5%"></div>
+          <div class="ab-float" data-ab-y="-0.16" data-ab-r="0.05" style="width:70px;height:70px;bottom:10%;left:3%"><svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M6.28 20L2.91 17.84L6.74 12.11H0V7.89H6.74L2.91 2.16L6.28 0L10 6.02L13.72 0L17.09 2.16L13.26 7.89H20V12.11H13.26L17.09 17.84L13.72 20L10 14.04L6.28 20Z" fill="#FF5A1F"/></svg></div>
+        </div>
+        <div class="container ab-id-grid">
+          <div class="ab-id-card-wrap reveal-block">
+            <div class="ab-par" data-ab-y="-0.07">
+              <article class="ab-id-card" aria-label="Thẻ sinh viên Lê Ngải Ly">
+                <div class="ab-id-head"><span>[STUDENT ID]</span><span>VNU-HUS // K71</span></div>
+                <div class="ab-img" data-par="y">
+                  <img src="assests/image/portrait.webp" alt="Ảnh thẻ Lê Ngải Ly" loading="lazy" onerror="this.style.display='none'" />
+                </div>
+                <h3 class="ab-id-name">Lê Ngải Ly</h3>
+                <dl class="ab-id-rows">
+                  <div class="ab-id-row"><dt>MSSV</dt><dd>26000326</dd></div>
+                  <div class="ab-id-row"><dt>Chuyên ngành</dt><dd>K71 STEM Khoa học dữ liệu — Khoa Toán - Cơ - Tin học</dd></div>
+                  <div class="ab-id-row"><dt>Đơn vị</dt><dd>Trường Đại học Khoa học Tự nhiên, ĐHQGHN</dd></div>
+                  <div class="ab-id-row"><dt>Hoạt động</dt><dd>Lớp trưởng K71 STEM-KHDL • Ban Khoa học Dữ liệu &amp; AI, CLB HAMIC</dd></div>
+                </dl>
+                <div class="ab-barcode" aria-hidden="true"></div>
+                <div class="ab-barcode-num" aria-hidden="true">26000326</div>
+              </article>
+            </div>
+          </div>
+
+          <div class="ab-id-main">
+            <div class="ab-section-head">
+              <span class="mono-kicker">[01 // HỒ SƠ CÁ NHÂN]</span>
+              <h2 class="display-lg reveal-heading parallax-title" data-anim="rise" data-parallax-x="0.03">Đôi nét<br />về mình</h2>
+            </div>
+            <p class="ab-statement word-reveal">
+              Mình là Lê Ngải Ly, sinh viên năm nhất chương trình K71 STEM Khoa học Dữ liệu. Mình tin rằng giá trị cốt lõi của dữ liệu không nằm ở khối lượng bản ghi, mà ở năng lực <span class="ab-hl">chắt lọc quy luật và diễn giải minh bạch</span> — chuẩn xác trên nền tảng toán học, mạch lạc trong trực quan hóa và luôn giữ <span class="ab-hl">tính liêm chính</span> trong từng quy trình xử lý.
+            </p>
+            <div class="ab-stats">
+              <div class="ab-stat reveal-block">
+                <div class="ab-stat-bar"><span></span></div>
+                <div class="ab-stat-num"><span class="ab-stat-count" data-target="6" data-pad="2">00</span></div>
+                <p class="ab-stat-text">chuyên đề thực hành năng lực số học phần VNU1001</p>
+              </div>
+              <div class="ab-stat reveal-block">
+                <div class="ab-stat-bar"><span></span></div>
+                <div class="ab-stat-num"><span class="ab-stat-count" data-target="16" data-pad="2">00</span></div>
+                <p class="ab-stat-text">công cụ số &amp; nền tảng AI được khai thác trong học tập</p>
+              </div>
+              <div class="ab-stat reveal-block">
+                <div class="ab-stat-bar"><span></span></div>
+                <div class="ab-stat-num"><span class="ab-stat-count" data-target="4" data-pad="2">00</span></div>
+                <p class="ab-stat-text">năm lộ trình nghiên cứu &amp; phát triển chuyên sâu</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sở thích & Mối quan tâm học thuật -->
+      <div class="ab-hobby-band">
+        <div class="ab-layer" aria-hidden="true">
+          <div class="ab-ghost" data-ab-x="0.10" data-ab-y="0.04" style="top:4%;right:-4%">Interests</div>
+          <div class="ab-float" data-ab-y="0.18" data-ab-r="-0.06" style="width:80px;height:80px;top:30%;right:6%"><svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M6.28 20L2.91 17.84L6.74 12.11H0V7.89H6.74L2.91 2.16L6.28 0L10 6.02L13.72 0L17.09 2.16L13.26 7.89H20V12.11H13.26L17.09 17.84L13.72 20L10 14.04L6.28 20Z" fill="#D20600"/></svg></div>
+        </div>
+        <div class="container">
+          <div class="ab-section-head">
+            <span class="mono-kicker">[SỞ THÍCH &amp; CHIỀU SÂU CÁ NHÂN]</span>
+            <h2 class="display-lg reveal-heading parallax-title" data-anim="blur-up" data-parallax-x="-0.03">Góc nhỏ ngoài<br />giảng đường</h2>
+          </div>
+          <div class="ab-hobby-list">
+            <div class="ab-hobby-row reveal-block" data-img="assests/image/about-hobby-01.webp">
+              <span class="ab-hobby-num">01</span>
+              <h3 class="ab-hobby-title">Khai phá dữ liệu thực nghiệm</h3>
+              <p class="ab-hobby-desc">Quan tâm đặc biệt đến quá trình tiền xử lý, làm sạch nhiễu và bóc tách các mối tương quan ẩn trong dữ liệu thực tế bằng Python và Pandas.</p>
+              <div class="ab-hobby-tags"><span>EDA</span><span>Pandas</span><span>Telco Churn</span></div>
+            </div>
+            <div class="ab-hobby-row reveal-block" data-img="assests/image/about-hobby-02.webp">
+              <span class="ab-hobby-num">02</span>
+              <h3 class="ab-hobby-title">Ngôn ngữ thiết kế tối giản</h3>
+              <p class="ab-hobby-desc">Yêu thích cấu trúc trình bày kiểu tạp chí học thuật: phân cấp thị giác rõ ràng, khoảng thở cân đối và tối ưu trải nghiệm đọc trên nền tảng web.</p>
+              <div class="ab-hobby-tags"><span>Editorial UI</span><span>Typography</span></div>
+            </div>
+            <div class="ab-hobby-row reveal-block" data-img="assests/image/about-hobby-03.webp">
+              <span class="ab-hobby-num">03</span>
+              <h3 class="ab-hobby-title">Trực quan hóa &amp; Truyền thông số</h3>
+              <p class="ab-hobby-desc">Chuyển hóa các khái niệm kỹ thuật thành ấn phẩm dễ tiếp cận thông qua đồ họa thông tin (Infographic) và sản xuất video học thuật.</p>
+              <div class="ab-hobby-tags"><span>Canva</span><span>CapCut</span><span>Firefly</span></div>
+            </div>
+            <div class="ab-hobby-row reveal-block" data-img="assests/image/about-hobby-04.webp">
+              <span class="ab-hobby-num">04</span>
+              <h3 class="ab-hobby-title">Cờ vua &amp; Giảng dạy kèm cặp</h3>
+              <p class="ab-hobby-desc">Rèn luyện tư duy tính toán chiến lược qua cờ vua, đồng thời duy trì hoạt động gia sư Toán – Tiếng Anh và sinh hoạt học thuật tại CLB HAMIC.</p>
+              <div class="ab-hobby-tags"><span>Cờ vua</span><span>Gia sư Toán &amp; Anh</span><span>CLB HAMIC</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02. MỤC TIÊU HỌC TẬP (CHẠY LIÊN TỤC + TỰ ĐỘNG CÓ ẢNH ĐẸP) ================= -->
+    <section class="ab-goals" id="about-goals">
+      <div class="ab-layer" aria-hidden="true"><div class="ab-ghost" data-ab-x="-0.08" data-ab-y="0.04" style="top:8%;left:2%">Goals</div></div>
+      <div class="container">
+        <div class="ab-goals-head">
+          <span class="mono-kicker">[02 // MỤC TIÊU HỌC TẬP]</span>
+          <h2 class="display-lg reveal-heading" data-anim="fly-up">Ba giai đoạn,<br />một định hướng</h2>
+        </div>
+      </div>
+
+      <!-- Băng chuyền 4 thẻ chạy ngang liên tục không ngừng -->
+      <div class="ab-goals-marquee">
+        <div class="ab-goals-track" id="ab-goals-track">
+          <article class="ab-goal-card">
+            <div class="ab-img">
+              <img src="assests/image/about-06.webp" alt="Giai đoạn ngắn hạn năm nhất" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=900&q=80';" />
+            </div>
+            <div class="ab-goal-top"><span>Ngắn hạn</span><span>Năm nhất • VNU1001</span></div>
+            <h3 class="ab-goal-title">Chuẩn hóa nền tảng</h3>
+            <ul class="ab-goal-list">
+              <li>Xây dựng nền tảng vững chắc về Giải tích, Đại số tuyến tính, Xác suất thống kê và tư duy lập trình Python.</li>
+              <li>Làm chủ bộ kỹ năng số học thuật: tổ chức dữ liệu khoa học, thẩm định nguồn tài liệu và ứng dụng AI tạo sinh có kiểm chứng.</li>
+            </ul>
+          </article>
+
+          <article class="ab-goal-card">
+            <div class="ab-img">
+              <img src="assests/image/about-07.webp" alt="Giai đoạn trung hạn nghiên cứu dữ liệu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80';" />
+            </div>
+            <div class="ab-goal-top"><span>Trung hạn</span><span>Năm 2 – Năm 3 • VNU-HUS</span></div>
+            <h3 class="ab-goal-title">Chuyên sâu &amp; Nghiên cứu</h3>
+            <ul class="ab-goal-list">
+              <li>Thành thạo hệ sinh thái Pandas, NumPy, Scikit-learn, trực quan hóa đa chiều và các kỹ thuật xử lý mất cân bằng lớp (Class Imbalance).</li>
+              <li>Tham gia nghiên cứu khoa học sinh viên tại Khoa Toán - Cơ - Tin học, các cuộc thi phân tích dữ liệu và dự án chuyên môn cùng CLB HAMIC.</li>
+            </ul>
+          </article>
+
+          <article class="ab-goal-card">
+            <div class="ab-img">
+              <img src="assests/image/about-08.webp" alt="Định hướng dài hạn Data Scientist" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&w=900&q=80';" />
+            </div>
+            <div class="ab-goal-top"><span>Dài hạn</span><span>Định hướng nghề nghiệp</span></div>
+            <h3 class="ab-goal-title">Data Scientist chuẩn mực</h3>
+            <ul class="ab-goal-list">
+              <li>Phát triển theo hướng Data Scientist / AI Engineer có nền tảng toán học vững vàng, giải quyết các bài toán dữ liệu thực tiễn.</li>
+              <li>Đặt đạo đức dữ liệu, tính minh bạch và liêm chính học thuật làm nguyên tắc cốt lõi trong mọi sản phẩm công nghệ.</li>
+            </ul>
+          </article>
+
+          <article class="ab-goal-card is-end">
+            <div class="ab-goal-top"><span>Lộ trình tổng thể</span><span>2026 → 2030</span></div>
+            <div>
+              <h3 class="ab-goal-title">Khám phá Data Roadmap</h3>
+              <p>Xem cách từng mục tiêu ngắn hạn, trung hạn và dài hạn được ánh xạ vào bốn năm học tập tại ĐH Khoa học Tự nhiên.</p>
+            </div>
+            <a href="roadmap.html" class="btn-flood"><span>Mở Data Roadmap →</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 03. GIÁ TRỊ CỦA PORTFOLIO ================= -->
+    <section class="ab-manifesto" id="about-manifesto">
+      <div class="ab-layer" aria-hidden="true">
+        <div class="ab-ghost" data-ab-x="-0.12" data-ab-y="0.06" style="top:6%;left:6%">Purpose</div>
+        <div class="ab-float ab-orb" data-ab-y="0.2" style="width:110px;height:110px;top:55%;right:4%"></div>
+        <div class="ab-float" data-ab-y="-0.14" data-ab-r="0.06" style="width:64px;height:64px;top:18%;right:8%"><svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M6.28 20L2.91 17.84L6.74 12.11H0V7.89H6.74L2.91 2.16L6.28 0L10 6.02L13.72 0L17.09 2.16L13.26 7.89H20V12.11H13.26L17.09 17.84L13.72 20L10 14.04L6.28 20Z" fill="#FF5A1F"/></svg></div>
+      </div>
+      <div class="container ab-man-grid">
+        <div class="ab-man-left">
+          <span class="mono-kicker">[03 // GIÁ TRỊ CỦA PORTFOLIO]</span>
+          <h2 class="display-lg reveal-heading" data-anim="rise">Mục tiêu của<br />không gian này</h2>
+          <p class="ab-man-lead">Website này được xây dựng vượt ra khỏi khuôn khổ một bài nộp cuối kỳ: đây là hồ sơ năng lực số lưu giữ trọn vẹn quá trình học tập, tư duy phản biện và thực hành công nghệ có trách nhiệm.</p>
+          <div class="ab-chip-row">
+            <span class="ab-chip">Hệ thống hóa kỹ năng số VNU1001</span>
+            <span class="ab-chip">Lưu trữ &amp; chia sẻ minh chứng học thuật</span>
+          </div>
+        </div>
+        <div class="ab-timeline" id="ab-timeline">
+          <div class="ab-timeline-fill" aria-hidden="true"></div>
+          <div class="ab-pillar">
+            <span class="ab-pillar-num">TRỤ CỘT 01</span>
+            <h3 class="ab-pillar-title">Kết nối sáu học phần thành hệ thống</h3>
+            <p class="ab-pillar-text">Từ quản trị cấu trúc tệp tin, truy xuất tài liệu bình duyệt IEEE/ACM, kỹ nghệ Prompt R-C-T-F đến cộng tác trực tuyến — mọi nội dung không nằm rời rạc trong từng tệp PDF mà được liên kết thành một mạch phát triển năng lực xuyên suốt.</p>
+          </div>
+          <div class="ab-pillar">
+            <span class="ab-pillar-num">TRỤ CỘT 02</span>
+            <h3 class="ab-pillar-title">Minh bạch hóa quy trình làm việc với AI</h3>
+            <p class="ab-pillar-text">Lưu giữ đầy đủ nhật ký tương tác, đối sánh câu lệnh gốc với phiên bản tối ưu, lịch sử chỉnh sửa và trích dẫn chuẩn APA 7 / Harvard — thể hiện vai trò chủ động kiểm chứng của người học theo quy định liêm chính học thuật tại ĐHQGHN.</p>
+          </div>
+          <div class="ab-pillar">
+            <span class="ab-pillar-num">TRỤ CỘT 03</span>
+            <h3 class="ab-pillar-title">Chuyển hóa nội dung học thuật thành trải nghiệm web</h3>
+            <p class="ab-pillar-text">Vận dụng trực tiếp kiến thức HTML, CSS và JavaScript để tổ chức thông tin khoa học thành một giao diện trực quan, dễ tra cứu và có tính thẩm mỹ cao.</p>
+          </div>
+          <div class="ab-pillar">
+            <span class="ab-pillar-num">TRỤ CỘT 04</span>
+            <h3 class="ab-pillar-title">Hồ sơ năng lực số kế thừa dài hạn</h3>
+            <p class="ab-pillar-text">Tạo lập một địa chỉ lưu trữ tập trung, sẵn sàng mở rộng với các dự án phân tích dữ liệu Python, cuộc thi Kaggle và công trình nghiên cứu khoa học trong suốt bốn năm đại học.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 04. HỆ SINH THÁI CÔNG CỤ (CHỈ CHỮ, CHẠY LIÊN TỤC) ================= -->
+    <section class="ab-stack" id="about-stack">
+      <div class="ab-layer" aria-hidden="true">
+        <div class="ab-ghost" data-ab-x="0.10" data-ab-y="0.05" style="top:3%;right:-6%">Toolkit</div>
+      </div>
+      <div class="container">
+        <div class="ab-section-head">
+          <span class="mono-kicker">[04 // HỆ SINH THÁI CÔNG CỤ]</span>
+          <h2 class="display-lg reveal-heading parallax-title" data-anim="blur-up" data-parallax-x="0.03">Công cụ<br />thực hành số</h2>
+          <p class="ab-stack-intro">Mười sáu công cụ chuyên môn được sử dụng trực tiếp trong quá trình hoàn thiện sáu bài thực hành. Chọn từng nhóm bên dưới để làm nổi bật nhóm công cụ tương ứng.</p>
+        </div>
+        <div class="ab-tabs" role="group" aria-label="Lọc công cụ theo nhóm">
+          <button type="button" class="ab-tab is-active" data-filter="all" aria-pressed="true">Tất cả (16)</button>
+          <button type="button" class="ab-tab" data-filter="data" aria-pressed="false">Dữ liệu &amp; Lập trình</button>
+          <button type="button" class="ab-tab" data-filter="ai" aria-pressed="false">AI &amp; Nghiên cứu</button>
+          <button type="button" class="ab-tab" data-filter="create" aria-pressed="false">Sáng tạo &amp; Trực quan</button>
+          <button type="button" class="ab-tab" data-filter="team" aria-pressed="false">Hợp tác &amp; Quản trị</button>
+        </div>
+        <div class="ab-tool-count" id="ab-tool-count" aria-live="polite"></div>
+      </div>
+
+      <div class="ab-marquee-flat" id="ab-wall">
+        <div class="ab-flat-row">
+          <div class="ab-flat-track track-to-left">
+            <article class="ab-tcard" data-cat="data">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 03 • 06</span><span class="ab-tcat">DATA</span></div>
+              <h3>Python &amp; Pandas</h3>
+              <p>Tiền xử lý dữ liệu, phân tích khám phá (EDA), chuẩn hóa kiểu dữ liệu và xử lý giá trị khuyết thiếu.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="data">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 01</span><span class="ab-tcat">DATA</span></div>
+              <h3>Windows File Explorer</h3>
+              <p>Thiết lập cấu trúc cây thư mục khoa học, chuẩn hóa quy tắc đặt tên và quản lý an toàn tệp tin.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="data">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 06</span><span class="ab-tcat">DATA</span></div>
+              <h3>Google Colab</h3>
+              <p>Môi trường thực thi mã nguồn Python trực tuyến và kiểm thử quy trình phân tích dữ liệu minh bạch.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="data">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 06</span><span class="ab-tcat">DATA</span></div>
+              <h3>Telco Customer Churn</h3>
+              <p>Tập dữ liệu thực nghiệm phân tích hành vi rời bỏ dịch vụ, chuẩn hóa biến số học TotalCharges.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="ai">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 03 • 05</span><span class="ab-tcat">AI &amp; RESEARCH</span></div>
+              <h3>ChatGPT</h3>
+              <p>Thử nghiệm các kỹ thuật gợi ý (Prompting), cô đọng thông điệp truyền thông và cấu trúc nội dung.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="ai">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 06</span><span class="ab-tcat">AI &amp; RESEARCH</span></div>
+              <h3>Google Gemini</h3>
+              <p>Hỗ trợ tối ưu hóa mã nguồn Pandas, đối chiếu quy chuẩn học thuật kèm nhật ký trích dẫn đầy đủ.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="ai">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 02</span><span class="ab-tcat">AI &amp; RESEARCH</span></div>
+              <h3>IEEE · ACM · Scholar</h3>
+              <p>Khai thác cơ sở dữ liệu khoa học bình duyệt bằng toán tử Boolean và thẩm định độ tin cậy nguồn.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="ai">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 03</span><span class="ab-tcat">AI &amp; RESEARCH</span></div>
+              <h3>Khung Prompt R-C-T-F</h3>
+              <p>Phối hợp Role Prompting, Chain-of-Thought và Few-Shot để nâng cao độ chính xác đầu ra của AI.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="ab-flat-row">
+          <div class="ab-flat-track track-to-right">
+            <article class="ab-tcard" data-cat="create">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 05</span><span class="ab-tcat">VISUAL</span></div>
+              <h3>Canva AI</h3>
+              <p>Thiết kế bố cục lưới hai cột và hoàn thiện ấn phẩm Infographic tuyên truyền an toàn dữ liệu.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="create">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 05</span><span class="ab-tcat">VISUAL</span></div>
+              <h3>Adobe Firefly</h3>
+              <p>Khởi tạo hình ảnh biểu tượng vector và minh họa trực quan phục vụ thiết kế truyền thông số.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="create">
+              <div class="ab-tcard-head"><span class="ab-ttag">NHÓM 3</span><span class="ab-tcat">VISUAL</span></div>
+              <h3>CapCut</h3>
+              <p>Biên tập, dựng nhịp hình và xử lý hậu kỳ cho video thuyết trình ứng dụng AI trong nghiên cứu.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="create">
+              <div class="ab-tcard-head"><span class="ab-ttag">PORTFOLIO</span><span class="ab-tcat">VISUAL</span></div>
+              <h3>HTML · CSS · JS</h3>
+              <p>Xây dựng kiến trúc đa trang, hệ thống chuyển động tương tác và giao diện biên tập cho Portfolio.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="team">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 04</span><span class="ab-tcat">TEAMWORK</span></div>
+              <h3>Trello Kanban</h3>
+              <p>Phân rã công việc, kiểm soát sáu cột mốc tiến độ và điều phối thành viên nhóm trực tuyến.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="team">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 04</span><span class="ab-tcat">TEAMWORK</span></div>
+              <h3>Google Docs</h3>
+              <p>Đồng biên tập bảng hỏi khảo sát, phản biện chéo qua bình luận và truy vết lịch sử phiên bản.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="team">
+              <div class="ab-tcard-head"><span class="ab-ttag">BÀI 04</span><span class="ab-tcat">TEAMWORK</span></div>
+              <h3>Google Drive</h3>
+              <p>Tổ chức không gian lưu trữ dùng chung và thiết lập phân quyền truy cập an toàn theo vai trò.</p>
+            </article>
+
+            <article class="ab-tcard" data-cat="team">
+              <div class="ab-tcard-head"><span class="ab-ttag">PORTFOLIO</span><span class="ab-tcat">TEAMWORK</span></div>
+              <h3>Netlify</h3>
+              <p>Triển khai và xuất bản hệ thống website Portfolio lên môi trường trực tuyến ổn định.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 05. TRÍCH DẪN YÊU THÍCH (GIỮ NGUYÊN NỘI DUNG, CHẠY LIÊN TỤC KHÔNG DỪNG) ================= -->
+    <section class="ab-quotes" id="about-quotes">
+      <div class="ab-layer" aria-hidden="true">
+        <div class="ab-ghost" data-ab-x="-0.10" data-ab-y="0.05" style="top:2%;left:3%">Quotes</div>
+      </div>
+      <div class="container">
+        <div class="band-header-center">
+          <span class="mono-kicker">[05 // TRÍCH DẪN YÊU THÍCH]</span>
+          <h2 class="display-lg reveal-heading" data-anim="rise" style="text-align:center">Lời đáng nhớ</h2>
+        </div>
+      </div>
+      <div class="ab-quote-track" id="ab-quote-track">
+        <div class="ab-img ab-quote-photo" data-par="x"><img src="assests/image/about-quote-01.webp" alt="George E. P. Box" loading="lazy" onerror="this.style.display='none'" /></div>
+        <figure class="ab-quote-card is-ember"><div><div class="ab-quote-mark">“</div><blockquote class="ab-quote-text">Mọi mô hình đều sai, nhưng một số mô hình hữu ích.</blockquote><p class="ab-quote-orig">“All models are wrong, but some are useful.”</p></div><figcaption><div class="ab-quote-name">George E. P. Box</div><div class="ab-quote-role">Nhà thống kê</div></figcaption></figure>
+        <div class="ab-img ab-quote-photo" data-par="x"><img src="assests/image/about-quote-02.webp" alt="John W. Tukey" loading="lazy" onerror="this.style.display='none'" /></div>
+        <figure class="ab-quote-card is-white"><div><div class="ab-quote-mark">“</div><blockquote class="ab-quote-text">Một câu trả lời gần đúng cho đúng câu hỏi còn đáng giá hơn một câu trả lời chính xác cho sai câu hỏi.</blockquote></div><figcaption><div class="ab-quote-name">John W. Tukey</div><div class="ab-quote-role">Nhà thống kê</div></figcaption></figure>
+        <div class="ab-img ab-quote-photo" data-par="x"><img src="assests/image/about-quote-03.webp" alt="Alan Turing" loading="lazy" onerror="this.style.display='none'" /></div>
+        <figure class="ab-quote-card is-orange"><div><div class="ab-quote-mark">“</div><blockquote class="ab-quote-text">Chúng ta chỉ nhìn được một đoạn đường ngắn phía trước, nhưng đã thấy rất nhiều việc cần làm ở đó.</blockquote></div><figcaption><div class="ab-quote-name">Alan Turing</div><div class="ab-quote-role">Nhà toán học</div></figcaption></figure>
+        <div class="ab-img ab-quote-photo" data-par="x"><img src="assests/image/about-quote-04.webp" alt="Tục ngữ Việt Nam" loading="lazy" onerror="this.style.display='none'" /></div>
+        <figure class="ab-quote-card is-red"><div><div class="ab-quote-mark">“</div><blockquote class="ab-quote-text">Có công mài sắt, có ngày nên kim.</blockquote></div><figcaption><div class="ab-quote-name">Tục ngữ Việt Nam</div><div class="ab-quote-role">Kho tàng dân gian</div></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ================= ĐIỀU HƯỚNG TRANG TRƯỚC / TRANG SAU ĐỒNG NHẤT ================= -->
+    <section class="ab-cta" aria-label="Điều hướng chuyển trang">
+      <div class="ab-cta-rows" aria-hidden="true">
+        <div class="ab-cta-row is-outline"><span>Hồ sơ &amp; Định hướng ·</span><span>Hồ sơ &amp; Định hướng ·</span></div>
+        <div class="ab-cta-row is-solid is-ember"><span>Tiếp tục hành trình dữ liệu ·</span><span>Tiếp tục hành trình dữ liệu ·</span></div>
+      </div>
+
+      <div class="ab-pager-bar">
+        <a href="index.html" class="ab-pager-btn">
+          <span class="ab-pager-dir">← TRANG TRƯỚC</span>
+          <strong>Trang chủ</strong>
+        </a>
+
+        <a href="roadmap.html" class="ab-pager-btn">
+          <span class="ab-pager-dir">LỘ TRÌNH 4 NĂM ↗</span>
+          <strong>Data Roadmap</strong>
+        </a>
+
+        <a href="projects.html" class="ab-pager-btn">
+          <span class="ab-pager-dir">TRANG SAU →</span>
+          <strong>Dự án (06)</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER (Giữ nguyên; "Quay lại đầu trang" → đầu trang About Me) -->
+  <footer class="footer-lanyard" id="contact">
+    <div class="footer-grid-3">
+      <div class="footer-cell">
+        <div class="footer-cell-head">
+          <span>SITEMAP</span>
+          <span class="corner-sq" aria-hidden="true"></span>
+        </div>
+        <div class="footer-sitemap-cols">
+          <div class="footer-link-list">
+            <a href="index.html">Trang chủ</a>
+            <a href="about.html">About Me</a>
+            <a href="projects.html">Dự án (06)</a>
+            <a href="index.html#experience">Dự án thực tế</a>
+          </div>
+          <div class="footer-link-list">
+            <a href="roadmap.html">Data Roadmap</a>
+            <a href="summary.html">Tổng kết</a>
+            <a href="archive.html">Minh chứng PDF</a>
+            <a href="archive.html#references">Tham khảo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-cell">
+        <div class="footer-cell-head">
+          <span>DETAILS</span>
+          <span class="corner-sq" aria-hidden="true"></span>
+        </div>
+        <div class="footer-link-list">
+          <span>Lê Ngải Ly • MSSV: 26000326</span>
+          <span>Lớp K71 STEM Khoa học Dữ liệu</span>
+          <span>ĐH Khoa học Tự nhiên, ĐHQGHN</span>
+          <span>Hà Nội, Việt Nam</span>
+        </div>
+      </div>
+
+      <div class="footer-cell">
+        <div class="footer-cell-head">
+          <span>CONNECT</span>
+          <span class="corner-sq" aria-hidden="true"></span>
+        </div>
+        <div class="footer-link-list">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.kaggle.com/" target="_blank" rel="noopener">Kaggle ↗</a>
+          <a href="#top">Quay lại đầu trang ↑</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-band">
+      <div class="footer-giant-name">LÊ NGẢI LY</div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <span>© 2026 LÊ NGẢI LY</span>
+      <span>K71 STEM KHOA HỌC DỮ LIỆU</span>
+      <span>VNU1001 • DIGITAL PORTFOLIO</span>
+      <span>DESIGNED &amp; BUILT BY LÊ NGẢI LY</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

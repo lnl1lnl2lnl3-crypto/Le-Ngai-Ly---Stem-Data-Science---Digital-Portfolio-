@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tổng kết Dự án — LÊ NGẢI LY | Digital Portfolio K71 Data Science</title>
+  <meta name="description" content="Trang Tổng kết hành trình xây dựng Digital Portfolio của Lê Ngải Ly (MSSV: 26000326) — Sinh viên năm nhất K71 STEM Khoa học dữ liệu, ĐH Khoa học Tự nhiên, ĐHQGHN." />
+
+  <!-- Hệ font chữ dùng chung toàn bộ Portfolio -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- File CSS dùng chung -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top" class="page-summary">
+
+  <!-- 0. PRELOADER (ĐỒNG NHẤT VỚI INDEX.HTML) -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">LNL<span>//</span>26</div>
+    <div class="preloader-meta">Lê Ngải Ly — Digital Portfolio • 2026</div>
+  </div>
+
+  <!-- 1. THANH ĐIỀU HƯỚNG CỐ ĐỊNH (GIỮ NGUYÊN 100% TỪ INDEX.HTML) -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-logo">LNL<span>//</span>26</div>
+        <span class="brand-tag">// K71 Data Science</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="index.html" class="nav-item">Trang chủ</a>
+
+        <div class="dropdown">
+          <a href="about.html" class="nav-item">About Me ▾</a>
+          <div class="dropdown-menu">
+            <a href="about.html#about-identity" class="dropdown-link">
+              <span>01 / Hồ sơ cá nhân</span>
+              <span>↗</span>
+            </a>
+            <a href="about.html#about-goals" class="dropdown-link">
+              <span>02 / Mục tiêu Học tập</span>
+              <span>↗</span>
+            </a>
+            <a href="about.html#about-manifesto" class="dropdown-link">
+              <span>03 / Mục tiêu của Portfolio</span>
+              <span>↗</span>
+            </a>
+            <a href="about.html#about-stack" class="dropdown-link">
+              <span>04 / Hệ sinh thái Công cụ</span>
+              <span>↗</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="about.html" class="dropdown-link" style="font-weight: 700;">
+              <span>Mở About Me</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="projects.html" class="nav-item">Dự án (06) ▾</a>
+          <div class="dropdown-menu">
+            <a href="projects/bai-1.html" class="dropdown-link">
+              <span>01 / Quản trị Tệp tin &amp; Thư mục</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-2.html" class="dropdown-link">
+              <span>02 / Khai thác &amp; Đánh giá Học thuật</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-3.html" class="dropdown-link">
+              <span>03 / Kỹ nghệ Prompt (R-C-T-F)</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-4.html" class="dropdown-link">
+              <span>04 / Hợp tác Trực tuyến (Nhóm 3)</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-5.html" class="dropdown-link">
+              <span>05 / AI Tạo sinh Sáng tạo Nội dung</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-6.html" class="dropdown-link">
+              <span>06 / Sử dụng AI Có Trách nhiệm</span>
+              <span>↗</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="projects.html" class="dropdown-link" style="font-weight: 700;">
+              <span>Mở không gian 6 Dự án (Bông hoa)</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="roadmap.html" class="nav-item">Data Roadmap ▾</a>
+          <div class="dropdown-menu">
+            <a href="roadmap.html#roadmap-step1" class="dropdown-link">
+              <span>01 / Chặng 1: Nền tảng Số &amp; AI</span>
+              <span>↗</span>
+            </a>
+            <a href="roadmap.html#roadmap-step2" class="dropdown-link">
+              <span>02 / Chặng 2: Python &amp; Khai phá EDA</span>
+              <span>↗</span>
+            </a>
+            <a href="roadmap.html#roadmap-step3" class="dropdown-link">
+              <span>03 / Chặng 3: Học máy &amp; NCKH</span>
+              <span>↗</span>
+            </a>
+            <a href="roadmap.html#roadmap-step4" class="dropdown-link">
+              <span>04 / Chặng 4: Ứng dụng &amp; Đạo đức AI</span>
+              <span>↗</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="roadmap.html" class="dropdown-link" style="font-weight: 700;">
+              <span>Mở Data Roadmap</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="summary.html" class="nav-item active">Tổng kết</a>
+        <a href="archive.html" class="nav-item">Minh chứng &amp; Tham khảo</a>
+      </nav>
+
+      <a href="#contact" class="btn-flood"><span>Kết nối ↗</span></a>
+    </div>
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </header>
+
+  <main class="main-wrapper">
+    <!-- 2. HERO TỔNG KẾT (PARALLAX 3 TẦNG + CHUỖI TIMELINE 4 MỐC CẢM NHẬN HIỂN THỊ ĐẦY ĐỦ) -->
+    <section class="sm-hero">
+      <!-- Chữ nền khổng lồ trôi Parallax ngược chiều -->
+      <div class="sm-bg-watermark sm-px" data-px="-0.08" aria-hidden="true">REFLECTION // 2026</div>
+
+      <div class="container">
+        <div class="sm-hero-card">
+          <div class="sm-hero-top">
+            <span class="sm-pill-red">[05 // TỔNG KẾT HÀNH TRÌNH VNU1001]</span>
+            <span class="sm-mono-id">LÊ NGẢI LY • MSSV: 26000326 • K71 STEM KHDL</span>
+          </div>
+
+          <!-- Tiêu đề 2 dòng tách lớp Parallax trái/phải -->
+          <h1 class="sm-hero-title">
+            <span class="sm-title-row sm-px" data-px="-0.045">TỔNG KẾT</span>
+            <span class="sm-title-row is-red sm-px" data-px="0.045">HÀNH TRÌNH SỐ</span>
+          </h1>
+
+          <p class="sm-hero-intro">
+            Nhìn lại trọn vẹn chặng đường từ những tuần đầu làm quen với giảng đường Đại học Khoa học Tự nhiên (ĐHQGHN) đến khi tự tay hoàn thiện website Digital Portfolio và 6 chuyên đề thực hành Khoa học Dữ liệu:
+          </p>
+
+          <!-- CHUỖI TIMELINE 4 CHẶNG CẢM NHẬN (HIỂN THỊ TRỌN VẸN, CÓ ĐƯỜNG DẪN ĐỔ MÀU ĐỘNG) -->
+          <div class="sm-timeline-rail" id="sm-timeline-rail">
+            <div class="sm-rail-line">
+              <div class="sm-rail-fill" id="sm-rail-fill"></div>
+            </div>
+
+            <div class="sm-timeline-grid">
+              <!-- Mốc 01 -->
+              <article class="sm-tl-node is-active" data-step="0">
+                <div class="sm-tl-dot">01</div>
+                <span class="sm-tl-kicker">CẢM NHẬN CÁ NHÂN</span>
+                <h3>Biến bài tập rời rạc thành câu chuyện liền mạch</h3>
+                <p>
+                  Thực hiện Portfolio ở học kỳ đầu tiên giúp mình hệ thống hóa toàn bộ 6 tuần thực hành thành một sản phẩm sống, dễ tra cứu và phản ánh đúng quá trình trưởng thành của bản thân.
+                </p>
+              </article>
+
+              <!-- Mốc 02 -->
+              <article class="sm-tl-node" data-step="1">
+                <div class="sm-tl-dot">02</div>
+                <span class="sm-tl-kicker">KIẾN THỨC CỐT LÕI</span>
+                <h3>Tư duy dữ liệu bài bản từ những bước nhỏ nhất</h3>
+                <p>
+                  Từ quy tắc đặt tên thư mục chuẩn ASCII, tìm bài báo qua toán tử Boolean đến viết Prompt R-C-T-F — mọi kỹ năng số đều gắn chặt với quy trình làm việc của ngành Khoa học Dữ liệu.
+                </p>
+              </article>
+
+              <!-- Mốc 03 -->
+              <article class="sm-tl-node" data-step="2">
+                <div class="sm-tl-dot">03</div>
+                <span class="sm-tl-kicker">ĐIỂM TÂM ĐẮC NHẤT</span>
+                <h3>Tự tay thiết kế &amp; lập trình giao diện tương tác</h3>
+                <p>
+                  Mình tự hào nhất khi không dùng mẫu dựng sẵn mà tự viết mã HTML/CSS/JS đồng bộ từ đầu, biến từng bài báo cáo khô khan thành mô hình tương tác trực quan trên trình duyệt.
+                </p>
+              </article>
+
+              <!-- Mốc 04 -->
+              <article class="sm-tl-node" data-step="3">
+                <div class="sm-tl-dot">04</div>
+                <span class="sm-tl-kicker">BÀI HỌC LIÊM CHÍNH</span>
+                <h3>Luôn kiểm chứng kép &amp; giữ vững vai trò làm chủ</h3>
+                <p>
+                  Rèn thói quen đối chiếu mọi gợi ý của AI với tài liệu chính thức (Pandas Docs, DOI tạp chí, số liệu Bộ Công an) chính là hành trang quý giá nhất mình mang theo suốt 4 năm đại học.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LƯỚI Ô VUÔNG BENTO 01: 8 Ô KÍN KHÍT 100% (KIẾN THỨC & KỸ NĂNG CỐT LÕI) -->
+    <section class="sm-white-band" id="sm-reflection">
+      <div class="sm-band-watermark sm-px" data-px="0.06" aria-hidden="true">SKILLS &amp; INSIGHTS</div>
+
+      <div class="container">
+        <div class="sm-band-head">
+          <span class="mono-kicker">[01 // KIẾN THỨC &amp; KỸ NĂNG QUAN TRỌNG NHẤT]</span>
+          <h2 class="sm-band-title sm-px" data-px="-0.03">NĂNG LỰC ĐÃ TÍCH LŨY</h2>
+          <p class="sm-band-lead">
+            Sáu nhóm năng lực số và tư duy Khoa học Dữ liệu được kết tinh qua từng bài thực hành, đan xen cùng không gian làm việc thực tế trong quá trình xây dựng Portfolio.
+          </p>
+        </div>
+
+        <!-- Lưới 4 cột × 2 hàng = 8 ô kín khít hoàn toàn, không bị trống bất kỳ ô nào -->
+        <div class="sm-bento-4x2">
+          <!-- Hàng 1 - Ô 1 -->
+          <article class="sm-tile is-cream">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge">KỸ NĂNG 01</span>
+              <span class="sm-tile-num">01</span>
+            </div>
+            <h3>Quản trị dữ liệu &amp; Tổ chức tệp khoa học</h3>
+            <p>
+              Chuẩn hóa cây thư mục <code>PascalCase_Underscore</code>, kiểm soát vòng đời tệp tin và phân quyền chia sẻ đám mây an toàn trên Windows &amp; Google Drive.
+            </p>
+          </article>
+
+          <!-- Hàng 1 - Ô 2 (Ảnh minh họa) -->
+          <figure class="sm-tile is-photo">
+            <img
+              src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80"
+              alt="Lập trình và thiết kế giao diện web trên VS Code"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>VS Code &amp; Web Dev</strong>
+              <span>Tự tay dựng giao diện đa trang đồng bộ</span>
+            </figcaption>
+          </figure>
+
+          <!-- Hàng 1 - Ô 3 -->
+          <article class="sm-tile is-white">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge">KỸ NĂNG 02</span>
+              <span class="sm-tile-num">02</span>
+            </div>
+            <h3>Khai thác &amp; Thẩm định tài liệu học thuật</h3>
+            <p>
+              Sử dụng truy vấn Boolean (<code>AND</code>, <code>OR</code>) trên IEEE, ACM, PLOS ONE; đọc hiểu 11 công trình về mất cân bằng lớp và trích dẫn chuẩn Harvard.
+            </p>
+          </article>
+
+          <!-- Hàng 1 - Ô 4 -->
+          <article class="sm-tile is-red-solid">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge is-light">KỸ NĂNG 03</span>
+              <span class="sm-tile-num is-light">03</span>
+            </div>
+            <h3>Kỹ nghệ Prompt (R-C-T-F) &amp; Phản biện</h3>
+            <p>
+              Nâng cấp câu lệnh bằng Role Prompting, Chain-of-Thought và Few-Shot để hỗ trợ phân tích EDA, gỡ lỗi mã nguồn Python/Pandas và thiết kế đề ôn tập.
+            </p>
+          </article>
+
+          <!-- Hàng 2 - Ô 5 (Ảnh minh họa) -->
+          <figure class="sm-tile is-photo">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+              alt="Phân tích dữ liệu khám phá Telco Customer Churn"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Python &amp; Pandas EDA</strong>
+              <span>Thực hành làm sạch dữ liệu Telco Churn</span>
+            </figcaption>
+          </figure>
+
+          <!-- Hàng 2 - Ô 6 -->
+          <article class="sm-tile is-cream">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge">KỸ NĂNG 04</span>
+              <span class="sm-tile-num">04</span>
+            </div>
+            <h3>Hợp tác trực tuyến &amp; Quản trị tiến độ</h3>
+            <p>
+              Phối hợp đồng bộ Trello, Google Docs (bình luận &amp; lịch sử phiên bản) và Google Drive cùng Nhóm 3 (QHT09) để triển khai khảo sát thói quen học tập.
+            </p>
+          </article>
+
+          <!-- Hàng 2 - Ô 7 -->
+          <article class="sm-tile is-white">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge">KỸ NĂNG 05</span>
+              <span class="sm-tile-num">05</span>
+            </div>
+            <h3>Sáng tạo nội dung &amp; Kể chuyện trực quan</h3>
+            <p>
+              Kết hợp ChatGPT, Adobe Firefly và Canva AI để thiết kế Infographic cảnh báo an toàn dữ liệu cá nhân, tự chủ 60% khâu kiểm chứng số liệu và dàn trang.
+            </p>
+          </article>
+
+          <!-- Hàng 2 - Ô 8 -->
+          <article class="sm-tile is-ink">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge is-light">KỸ NĂNG 06</span>
+              <span class="sm-tile-num is-light">06</span>
+            </div>
+            <h3>Liêm chính học thuật &amp; Đạo đức AI</h3>
+            <p>
+              Tuân thủ hướng dẫn của ĐHQGHN, tự thiết lập bộ 6 nguyên tắc vàng, kiểm chứng chéo với Pandas Documentation và minh bạch khai báo theo chuẩn APA 7.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LƯỚI Ô VUÔNG BENTO 02: 8 Ô KÍN KHÍT 100% (ĐIỂM TÂM ĐẮC & THÁCH THỨC) -->
+    <section class="sm-cream-band" id="sm-highlights">
+      <div class="sm-band-watermark sm-px" data-px="-0.06" aria-hidden="true">HIGHS &amp; CHALLENGES</div>
+
+      <div class="container">
+        <div class="sm-band-head">
+          <span class="mono-kicker">[02 // ĐIỂM NHẤN &amp; BÀI HỌC VƯỢT KHÓ]</span>
+          <h2 class="sm-band-title sm-px" data-px="0.03">TÂM ĐẮC &amp; THÁCH THỨC</h2>
+          <p class="sm-band-lead">
+            Hàng trên là những điểm khiến mình hài lòng nhất khi hoàn thiện Portfolio; hàng dưới là những trở ngại thực tế đã giúp mình rèn tính kiên nhẫn và tư duy giải quyết vấn đề.
+          </p>
+        </div>
+
+        <div class="sm-bento-4x2">
+          <!-- HÀNG 1: 3 ĐIỂM TÂM ĐẮC + 1 ẢNH MINH HỌA -->
+          <article class="sm-tile is-white">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge">TÂM ĐẮC 01</span>
+              <span class="sm-tile-num">★</span>
+            </div>
+            <h3>Bản sắc thiết kế thống nhất &amp; Khác biệt</h3>
+            <p>
+              Giữ xuyên suốt bảng màu Kem ngà – Đỏ son – Đen mực cùng hệ chữ Editorial từ trang chủ đến từng bài tập chi tiết, tạo nên dấu ấn cá nhân rõ nét thay vì dùng mẫu có sẵn.
+            </p>
+          </article>
+
+          <figure class="sm-tile is-photo">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+              alt="Làm việc nhóm trực tuyến và trao đổi học thuật"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Nhóm 3 • QHT09</strong>
+              <span>Phối hợp nhịp nhàng từ khảo sát đến sản phẩm</span>
+            </figcaption>
+          </figure>
+
+          <article class="sm-tile is-white">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge">TÂM ĐẮC 02</span>
+              <span class="sm-tile-num">★</span>
+            </div>
+            <h3>Trải nghiệm tương tác trực tiếp trên web</h3>
+            <p>
+              Biến báo cáo tĩnh thành không gian tương tác thật: bông hoa 6 cánh bung nở, trình mô phỏng File Explorer 12 bước, kho tra cứu 11 bài báo khoa học và phòng thí nghiệm Prompt.
+            </p>
+          </article>
+
+          <article class="sm-tile is-red-solid">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge is-light">TÂM ĐẮC 03</span>
+              <span class="sm-tile-num is-light">★</span>
+            </div>
+            <h3>Gắn kết trọn vẹn với ngành Khoa học Dữ liệu</h3>
+            <p>
+              Mọi ví dụ từ SMOTE, PR-AUC, xử lý kiểu dữ liệu cột <code>TotalCharges</code> trên bộ Telco Churn đến lộ trình 4 năm đều bám sát chương trình học K71 STEM KHDL.
+            </p>
+          </article>
+
+          <!-- HÀNG 2: 3 THÁCH THỨC & GIẢI PHÁP + 1 ẢNH MINH HỌA -->
+          <article class="sm-tile is-ink">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge is-light">THÁCH THỨC 01</span>
+              <span class="sm-tile-num is-light">!</span>
+            </div>
+            <h3>Cân bằng giữa hiệu ứng đẹp và độ ổn định bố cục</h3>
+            <p>
+              <strong>Khó khăn:</strong> Nhiều hiệu ứng cuộn ngang hoặc hình góc dễ làm lệch khung chữ.<br />
+              <strong>Giải pháp:</strong> Rà soát từng phần tử trên DevTools, khóa phạm vi CSS theo từng trang và ưu tiên sự thoáng sạch.
+            </p>
+          </article>
+
+          <article class="sm-tile is-white">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge">THÁCH THỨC 02</span>
+              <span class="sm-tile-num">!</span>
+            </div>
+            <h3>Kiểm chứng số liệu &amp; Lỗi gợi ý từ AI</h3>
+            <p>
+              <strong>Khó khăn:</strong> AI đôi khi tự tạo số liệu thiếu nguồn hoặc gợi ý tham số Pandas lỗi thời.<br />
+              <strong>Giải pháp:</strong> Đối chiếu trực tiếp với báo cáo Bộ Công an, DOI tạp chí và Pandas Documentation.
+            </p>
+          </article>
+
+          <figure class="sm-tile is-photo">
+            <img
+              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"
+              alt="Tổng hợp tài liệu và kiểm chứng nguồn gốc khoa học"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Kiểm chứng kép</strong>
+              <span>Đối chiếu chéo dữ liệu và chuẩn trích dẫn APA 7</span>
+            </figcaption>
+          </figure>
+
+          <article class="sm-tile is-white">
+            <div class="sm-tile-top">
+              <span class="sm-tile-badge">THÁCH THỨC 03</span>
+              <span class="sm-tile-num">!</span>
+            </div>
+            <h3>Cân đối thời gian song song nhiều học phần</h3>
+            <p>
+              <strong>Khó khăn:</strong> Vừa học Giải tích, Đại số tuyến tính, Triết học vừa hoàn thiện 6 bài tập và dựng website.<br />
+              <strong>Giải pháp:</strong> Chia nhỏ đầu việc theo mốc tuần trên Trello và lưu trữ tệp tin khoa học ngay từ đầu.
+            </p>
+          </article>
+        </div>
+
+        <!-- Điều hướng Trang trước / Trang sau đồng bộ -->
+        <div class="ab-pager-bar" style="margin-top: 56px; max-width: 100%; padding: 0;">
+          <a href="roadmap.html" class="ab-pager-btn">
+            <span class="ab-pager-dir">← TRANG TRƯỚC</span>
+            <strong>Data Roadmap</strong>
+          </a>
+
+          <a href="index.html" class="ab-pager-btn">
+            <span class="ab-pager-dir">QUAY VỀ ⌂</span>
+            <strong>Trang chủ</strong>
+          </a>
+
+          <a href="archive.html" class="ab-pager-btn is-next-highlight">
+            <span class="ab-pager-dir">TRANG SAU →</span>
+            <strong>Minh chứng &amp; Tham khảo</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER (GIỮ NGUYÊN 100% TỪ INDEX.HTML) -->
+  <footer class="footer-lanyard" id="contact">
+    <div class="footer-grid-3">
+      <div class="footer-cell">
+        <div class="footer-cell-head">
+          <span>SITEMAP</span>
+          <span class="corner-sq" aria-hidden="true"></span>
+        </div>
+        <div class="footer-sitemap-cols">
+          <div class="footer-link-list">
+            <a href="index.html">Trang chủ</a>
+            <a href="about.html">About Me</a>
+            <a href="projects.html">Dự án (06)</a>
+            <a href="index.html#experience">Dự án thực tế</a>
+          </div>
+          <div class="footer-link-list">
+            <a href="roadmap.html">Data Roadmap</a>
+            <a href="summary.html">Tổng kết</a>
+            <a href="archive.html">Minh chứng PDF</a>
+            <a href="archive.html#references">Tham khảo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-cell">
+        <div class="footer-cell-head">
+          <span>DETAILS</span>
+          <span class="corner-sq" aria-hidden="true"></span>
+        </div>
+        <div class="footer-link-list">
+          <span>Lê Ngải Ly • MSSV: 26000326</span>
+          <span>Lớp K71 STEM Khoa học Dữ liệu</span>
+          <span>ĐH Khoa học Tự nhiên, ĐHQGHN</span>
+          <span>Hà Nội, Việt Nam</span>
+        </div>
+      </div>
+
+      <div class="footer-cell">
+        <div class="footer-cell-head">
+          <span>CONNECT</span>
+          <span class="corner-sq" aria-hidden="true"></span>
+        </div>
+        <div class="footer-link-list">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.kaggle.com/" target="_blank" rel="noopener">Kaggle ↗</a>
+          <a href="#top">Quay lại đầu trang ↑</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-band">
+      <div class="footer-giant-name">LÊ NGẢI LY</div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <span>© 2026 LÊ NGẢI LY</span>
+      <span>K71 STEM KHOA HỌC DỮ LIỆU</span>
+      <span>VNU1001 • DIGITAL PORTFOLIO</span>
+      <span>DESIGNED &amp; BUILT BY LÊ NGẢI LY</span>
+    </div>
+  </footer>
+
+  <!-- File JS dùng chung -->
+  <script src="script.js"></script>
+</body>
+</html>

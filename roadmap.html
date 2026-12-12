@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Roadmap — LÊ NGẢI LY | Digital Portfolio K71 Data Science</title>
+  <meta name="description" content="Lộ trình 4 năm học tập và nghiên cứu Khoa học Dữ liệu của Lê Ngải Ly (MSSV: 26000326) — Sinh viên năm nhất K71 STEM Khoa học dữ liệu, ĐH Khoa học Tự nhiên, ĐHQGHN." />
+
+  <!-- Hệ font chữ dùng chung toàn bộ Portfolio -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- File CSS dùng chung -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top" class="page-roadmap">
+
+  <!-- 0. PRELOADER (ĐỒNG NHẤT VỚI INDEX.HTML) -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">LNL<span>//</span>26</div>
+    <div class="preloader-meta">Lê Ngải Ly — Digital Portfolio • 2026</div>
+  </div>
+
+  <!-- 1. THANH ĐIỀU HƯỚNG CỐ ĐỊNH (GIỮ NGUYÊN 100% TỪ INDEX.HTML) -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-logo">LNL<span>//</span>26</div>
+        <span class="brand-tag">// K71 Data Science</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="index.html" class="nav-item">Trang chủ</a>
+
+        <!-- Dropdown About Me -->
+        <div class="dropdown">
+          <a href="about.html" class="nav-item">About Me ▾</a>
+          <div class="dropdown-menu">
+            <a href="about.html#about-identity" class="dropdown-link">
+              <span>01 / Hồ sơ cá nhân</span>
+              <span>↗</span>
+            </a>
+            <a href="about.html#about-goals" class="dropdown-link">
+              <span>02 / Mục tiêu Học tập</span>
+              <span>↗</span>
+            </a>
+            <a href="about.html#about-manifesto" class="dropdown-link">
+              <span>03 / Mục tiêu của Portfolio</span>
+              <span>↗</span>
+            </a>
+            <a href="about.html#about-stack" class="dropdown-link">
+              <span>04 / Hệ sinh thái Công cụ</span>
+              <span>↗</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="about.html" class="dropdown-link" style="font-weight: 700;">
+              <span>Mở About Me</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dropdown Dự án (06) -->
+        <div class="dropdown">
+          <a href="projects.html" class="nav-item">Dự án (06) ▾</a>
+          <div class="dropdown-menu">
+            <a href="projects/bai-1.html" class="dropdown-link">
+              <span>01 / Quản trị Tệp tin &amp; Thư mục</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-2.html" class="dropdown-link">
+              <span>02 / Khai thác &amp; Đánh giá Học thuật</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-3.html" class="dropdown-link">
+              <span>03 / Kỹ nghệ Prompt (R-C-T-F)</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-4.html" class="dropdown-link">
+              <span>04 / Hợp tác Trực tuyến (Nhóm 3)</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-5.html" class="dropdown-link">
+              <span>05 / AI Tạo sinh Sáng tạo Nội dung</span>
+              <span>↗</span>
+            </a>
+            <a href="projects/bai-6.html" class="dropdown-link">
+              <span>06 / Sử dụng AI Có Trách nhiệm</span>
+              <span>↗</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="projects.html" class="dropdown-link" style="font-weight: 700;">
+              <span>Mở không gian 6 Dự án (Bông hoa)</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dropdown Data Roadmap (Đang Active) -->
+        <div class="dropdown">
+          <a href="roadmap.html" class="nav-item active">Data Roadmap ▾</a>
+          <div class="dropdown-menu">
+            <a href="#roadmap-step1" class="dropdown-link">
+              <span>01 / Chặng 1: Nền tảng Số &amp; AI</span>
+              <span>↗</span>
+            </a>
+            <a href="#roadmap-step2" class="dropdown-link">
+              <span>02 / Chặng 2: Python &amp; Khai phá EDA</span>
+              <span>↗</span>
+            </a>
+            <a href="#roadmap-step3" class="dropdown-link">
+              <span>03 / Chặng 3: Học máy &amp; NCKH</span>
+              <span>↗</span>
+            </a>
+            <a href="#roadmap-step4" class="dropdown-link">
+              <span>04 / Chặng 4: Ứng dụng &amp; Đạo đức AI</span>
+              <span>↗</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="roadmap.html" class="dropdown-link" style="font-weight: 700;">
+              <span>Mở Data Roadmap</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="summary.html" class="nav-item">Tổng kết</a>
+        <a href="archive.html" class="nav-item">Minh chứng &amp; Tham khảo</a>
+      </nav>
+
+      <a href="#contact" class="btn-flood"><span>Kết nối ↗</span></a>
+    </div>
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </header>
+
+  <main class="main-wrapper">
+    <!-- 2. HERO SECTION (ĐỒNG BỘ NỀN KEM #F8EBCB & KHUNG NOTCHED EDITORIAL) -->
+    <section class="rm-hero-section">
+      <div class="container">
+        <div class="rm-hero-frame">
+          <div class="rm-hero-top-row">
+            <span class="rm-kicker-tag">[04 // LỘ TRÌNH HỌC TẬP 2026 — 2030]</span>
+            <span class="rm-kicker-right">K71 STEM KHOA HỌC DỮ LIỆU • VNU-HUS</span>
+          </div>
+
+          <div class="rm-hero-main-grid">
+            <div class="rm-hero-left">
+              <h1 class="rm-display-title">
+                <span class="rm-title-line rm-parallax-x" data-px="-0.05">DATA</span>
+                <span class="rm-title-line rm-title-with-icon rm-parallax-x" data-px="0.05">
+                  <!-- Biểu tượng 3 lớp hình thoi Isometric theo tông Đỏ son - Kem - Đen mực -->
+                  <svg class="rm-isometric-slab" viewBox="0 0 75 80" fill="none" aria-hidden="true">
+                    <polygon points="2,58 37.5,72 73,58 73,63 37.5,77 2,63" fill="#0B0B0B" />
+                    <polygon points="37.5,44 73,58 37.5,72 2,58" fill="#F8EBCB" stroke="#0B0B0B" stroke-width="1.5" />
+                    <polygon points="2,42 37.5,56 73,42 73,47 37.5,61 2,47" fill="#7A0300" />
+                    <polygon points="37.5,28 73,42 37.5,56 2,42" fill="#D20600" />
+                    <polygon points="2,22 37.5,36 73,22 73,27 37.5,41 2,27" fill="#1F1F1F" />
+                    <polygon points="37.5,8 73,22 37.5,36 2,22" fill="#0B0B0B" />
+                  </svg>
+                  <span class="is-red">ROADMAP</span>
+                </span>
+              </h1>
+
+              <p class="rm-hero-lead">
+                Góc nhìn thực tế của một sinh viên năm nhất Trường Đại học Khoa học Tự nhiên (ĐHQGHN): bắt đầu từ việc rèn nếp sắp xếp tệp tin, học vững Giải tích – Đại số tuyến tính và những dòng code Python đầu tiên, hướng tới khả năng phân tích dữ liệu bài bản và có trách nhiệm.
+              </p>
+
+              <div class="rm-hero-actions">
+                <a href="#roadmap-stages" class="btn-pill-gradient">Xem 4 chặng lộ trình ↓</a>
+                <a href="projects.html" class="btn-flood"><span>Không gian 6 Dự án ↗</span></a>
+              </div>
+            </div>
+
+            <!-- Cột phải: Thẻ tóm tắt tọa độ học tập & Ảnh minh họa Data Science -->
+            <div class="rm-hero-right">
+              <div class="rm-status-card">
+                <div class="rm-status-head">
+                  <span>[FLIGHT PLAN • 4 NĂM ĐẠI HỌC]</span>
+                  <span>MSSV: 26000326</span>
+                </div>
+                <div class="rm-status-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+                    alt="Trực quan hóa và phân tích dữ liệu"
+                  />
+                </div>
+                <div class="rm-status-rows">
+                  <div class="rm-srow">
+                    <span>ĐIỂM XUẤT PHÁT</span>
+                    <strong>Năm nhất • Học phần VNU1001</strong>
+                  </div>
+                  <div class="rm-srow">
+                    <span>TRỌNG TÂM HIỆN TẠI</span>
+                    <strong>Toán cao cấp • Python • Pandas</strong>
+                  </div>
+                  <div class="rm-srow">
+                    <span>ĐÍCH ĐẾN 2030</span>
+                    <strong>Data Analyst / Scientist minh bạch</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KHỐI NỀN TẢNG NĂM NHẤT (TIÊU ĐỀ TRƯỢT WAAPI + MARQUEE VÔ TẬN) -->
+    <section class="rm-white-band" id="roadmap-foundations">
+      <div class="container">
+        <div class="rm-sec-header rm-slide-head" id="rm-head-1">
+          <span class="mono-kicker">[01 // NHỮNG VIÊN GẠCH ĐẦU TIÊN]</span>
+          <h2 class="rm-section-title rm-parallax-x" data-px="-0.04">NỀN TẢNG NĂM NHẤT</h2>
+          <p class="rm-section-desc">
+            Trước khi nghĩ đến các mô hình trí tuệ nhân tạo phức tạp, mình tập trung xây chắc năm trụ cột nền tảng đang được học và thực hành ngay trong năm học 2026.
+          </p>
+        </div>
+
+        <!-- Băng chuyền 5 trụ cột chạy mượt liên tục -->
+        <div class="rm-marquee-box" aria-label="Năm trụ cột nền tảng năm nhất">
+          <div class="rm-marquee-track" id="rm-marquee-track">
+            <div class="rm-pillar-tile">
+              <span class="rm-pillar-num">01</span>
+              <strong>Toán &amp; Xác suất</strong>
+              <span>Giải tích, Đại số tuyến tính &amp; Tư duy định lượng</span>
+            </div>
+            <div class="rm-pillar-tile">
+              <span class="rm-pillar-num">02</span>
+              <strong>Python &amp; Pandas</strong>
+              <span>Làm sạch bảng số liệu, EDA &amp; trực quan hóa</span>
+            </div>
+            <div class="rm-pillar-tile">
+              <span class="rm-pillar-num">03</span>
+              <strong>Đọc tài liệu chuẩn</strong>
+              <span>Tra cứu IEEE, ACM &amp; trích dẫn Harvard / APA 7</span>
+            </div>
+            <div class="rm-pillar-tile">
+              <span class="rm-pillar-num">04</span>
+              <strong>Kỹ nghệ Prompt</strong>
+              <span>Đặt câu lệnh R-C-T-F hỗ trợ gỡ lỗi &amp; phản biện</span>
+            </div>
+            <div class="rm-pillar-tile">
+              <span class="rm-pillar-num">05</span>
+              <strong>Đạo đức &amp; Liêm chính</strong>
+              <span>Kiểm chứng nguồn gốc, bảo mật dữ liệu cá nhân</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. KHỐI 4 CHẶNG HÀNH TRÌNH (THẺ 2 MẶT CHUYỂN SẮC + TRỒI BẬC THANG) -->
+    <section class="rm-cream-band" id="roadmap-stages">
+      <div class="container">
+        <div class="rm-sec-header rm-slide-head" id="rm-head-2">
+          <span class="mono-kicker">[02 // LỘ TRÌNH BỐN NĂM ĐẠI HỌC]</span>
+          <h2 class="rm-section-title rm-parallax-x" data-px="0.04">BỐN CHẶNG HÀNH TRÌNH</h2>
+          <p class="rm-section-desc">
+            Rê chuột (hoặc chạm trên điện thoại) vào từng chặng dưới đây để xem chi tiết mục tiêu học tập, kỹ năng cốt lõi và sản phẩm thực hành gắn liền với từng năm học.
+          </p>
+        </div>
+
+        <!-- Lưới 4 Thẻ Chặng (Khớp chính xác 4 điểm neo #roadmap-step1 .. #roadmap-step4) -->
+        <div class="rm-cards-grid" id="rm-cards-grid">
+
+          <!-- CHẶNG 01 (#roadmap-step1) -->
+          <article class="rm-stage-card" id="roadmap-step1" tabindex="0">
+            <div class="rm-card-face is-front">
+              <div class="rm-card-tab">/01</div>
+              <span class="rm-card-year">NĂM NHẤT (2026) • ĐANG THỰC HIỆN</span>
+              <h3 class="rm-card-h3">Nền tảng Số &amp;<br />Tư duy AI</h3>
+              <p class="rm-card-brief">
+                Làm chủ quản trị tệp tin, tìm kiếm tài liệu khoa học, kỹ nghệ Prompt và liêm chính học thuật (VNU1001).
+              </p>
+              <div class="rm-card-hint">
+                <span>Rê chuột để xem chi tiết</span>
+                <span>↗</span>
+              </div>
+            </div>
+
+            <div class="rm-card-face is-back">
+              <div class="rm-card-tab">/01</div>
+              <span class="rm-card-year">MỤC TIÊU NĂM NHẤT</span>
+              <h3 class="rm-card-h3">Nền tảng Số &amp;<br />Tư duy AI</h3>
+              <ul class="rm-card-list">
+                <li>Hoàn thiện 6 chuyên đề thực hành VNU1001.</li>
+                <li>Vững Giải tích, Đại số tuyến tính &amp; tin học cơ sở.</li>
+                <li>Thực hành 6 nguyên tắc vàng dùng AI có trách nhiệm.</li>
+              </ul>
+              <a href="projects.html" class="rm-card-action">Mở 6 Bài thực hành →</a>
+            </div>
+          </article>
+
+          <!-- CHẶNG 02 (#roadmap-step2) -->
+          <article class="rm-stage-card" id="roadmap-step2" tabindex="0">
+            <div class="rm-card-face is-front">
+              <div class="rm-card-tab">/02</div>
+              <span class="rm-card-year">NĂM 1 – NĂM 2 • THỰC HÀNH DỮ LIỆU</span>
+              <h3 class="rm-card-h3">Lập trình &amp;<br />Khai phá EDA</h3>
+              <p class="rm-card-brief">
+                Thực hành Python, Pandas, làm sạch và trực quan hóa dữ liệu qua các tập dữ liệu thực tế như Telco Churn.
+              </p>
+              <div class="rm-card-hint">
+                <span>Rê chuột để xem chi tiết</span>
+                <span>↗</span>
+              </div>
+            </div>
+
+            <div class="rm-card-face is-back">
+              <div class="rm-card-tab">/02</div>
+              <span class="rm-card-year">MỤC TIÊU NĂM 1–2</span>
+              <h3 class="rm-card-h3">Lập trình &amp;<br />Khai phá EDA</h3>
+              <ul class="rm-card-list">
+                <li>Thành thạo Python, Pandas, NumPy &amp; Matplotlib.</li>
+                <li>Xử lý dữ liệu khuyết thiếu, ép kiểu &amp; phát hiện ngoại lai.</li>
+                <li>Tham gia thực hành cùng Ban KHDL &amp; AI (CLB HAMIC).</li>
+              </ul>
+              <a href="projects/bai-6.html" class="rm-card-action">Xem thực hành Telco EDA →</a>
+            </div>
+          </article>
+
+          <!-- CHẶNG 03 (#roadmap-step3) -->
+          <article class="rm-stage-card" id="roadmap-step3" tabindex="0">
+            <div class="rm-card-face is-front">
+              <div class="rm-card-tab">/03</div>
+              <span class="rm-card-year">NĂM 2 – NĂM 3 • CHUYÊN SÂU</span>
+              <h3 class="rm-card-h3">Học máy &amp;<br />Nghiên cứu</h3>
+              <p class="rm-card-brief">
+                Đào sâu thuật toán phân loại, xử lý mất cân bằng lớp (SMOTE, PR-AUC) và nghiên cứu khoa học sinh viên HUS.
+              </p>
+              <div class="rm-card-hint">
+                <span>Rê chuột để xem chi tiết</span>
+                <span>↗</span>
+              </div>
+            </div>
+
+            <div class="rm-card-face is-back">
+              <div class="rm-card-tab">/03</div>
+              <span class="rm-card-year">MỤC TIÊU NĂM 2–3</span>
+              <h3 class="rm-card-h3">Học máy &amp;<br />Nghiên cứu</h3>
+              <ul class="rm-card-list">
+                <li>Cài đặt các mô hình Học máy cơ bản bằng Scikit-learn.</li>
+                <li>Đánh giá đúng mô hình lệch lớp bằng PR-AUC &amp; F1-score.</li>
+                <li>Tham gia đề tài NCKH sinh viên Khoa Toán - Cơ - Tin học.</li>
+              </ul>
+              <a href="projects/bai-2.html" class="rm-card-action">Xem tổng quan bài báo →</a>
+            </div>
+          </article>
+
+          <!-- CHẶNG 04 (#roadmap-step4) -->
+          <article class="rm-stage-card" id="roadmap-step4" tabindex="0">
+            <div class="rm-card-face is-front">
+              <div class="rm-card-tab">/04</div>
+              <span class="rm-card-year">NĂM 4+ (2030) • ĐÍCH ĐẾN</span>
+              <h3 class="rm-card-h3">Ứng dụng &amp;<br />Đạo đức AI</h3>
+              <p class="rm-card-brief">
+                Triển khai các giải pháp phân tích dữ liệu và trí tuệ nhân tạo minh bạch, bảo mật và phục vụ cộng đồng.
+              </p>
+              <div class="rm-card-hint">
+                <span>Rê chuột để xem chi tiết</span>
+                <span>↗</span>
+              </div>
+            </div>
+
+            <div class="rm-card-face is-back">
+              <div class="rm-card-tab">/04</div>
+              <span class="rm-card-year">MỤC TIÊU TỐT NGHIỆP</span>
+              <h3 class="rm-card-h3">Ứng dụng &amp;<br />Đạo đức AI</h3>
+              <ul class="rm-card-list">
+                <li>Hoàn thành khóa luận tốt nghiệp gắn với bài toán thực tế.</li>
+                <li>Mở rộng Portfolio thành hồ sơ năng lực Data Scientist.</li>
+                <li>Giữ vững chuẩn mực bảo mật dữ liệu &amp; đạo đức nghề nghiệp.</li>
+              </ul>
+              <a href="about.html" class="rm-card-action">Quay lại About Me →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. KHỐI LIÊN KẾT: 6 BÀI THỰC HÀNH GÓP PHẦN GÌ VÀO LỘ TRÌNH? -->
+    <section class="rm-white-band" id="roadmap-mapping">
+      <div class="container">
+        <div class="rm-sec-header rm-slide-head" id="rm-head-3">
+          <span class="mono-kicker">[03 // KẾT NỐI THỰC TIỄN]</span>
+          <h2 class="rm-section-title rm-parallax-x" data-px="-0.04">BẢN ĐỒ 06 BÀI TẬP</h2>
+          <p class="rm-section-desc">
+            Mỗi bài tập trong học phần VNU1001 đều đóng vai trò như một mắt xích chuẩn bị trực tiếp cho quy trình làm việc của sinh viên ngành Khoa học Dữ liệu.
+          </p>
+        </div>
+
+        <div class="rm-map-grid">
+          <a href="projects/bai-1.html" class="rm-map-row reveal-block">
+            <span class="rm-map-id">BÀI 01</span>
+            <strong>Quản trị Tệp tin &amp; Thư mục</strong>
+            <span>Tổ chức cây dữ liệu khoa học, tránh thất lạc và lỗi đường dẫn khi lập trình.</span>
+          </a>
+
+          <a href="projects/bai-2.html" class="rm-map-row reveal-block">
+            <span class="rm-map-id">BÀI 02</span>
+            <strong>Khai thác &amp; Đánh giá Học thuật</strong>
+            <span>Đọc hiểu 11 công trình về Class Imbalance &amp; SMOTE, biết cách chọn thước đo PR-AUC.</span>
+          </a>
+
+          <a href="projects/bai-3.html" class="rm-map-row reveal-block">
+            <span class="rm-map-id">BÀI 03</span>
+            <strong>Kỹ nghệ Prompt (R-C-T-F)</strong>
+            <span>Viết câu lệnh có cấu trúc để hỗ trợ EDA, tối ưu mã Pandas và ôn tập Học máy.</span>
+          </a>
+
+          <a href="projects/bai-4.html" class="rm-map-row reveal-block">
+            <span class="rm-map-id">BÀI 04</span>
+            <strong>Hợp tác Trực tuyến (Nhóm 3)</strong>
+            <span>Quản lý tiến độ trên Trello, đồng biên tập Google Docs và phân quyền dữ liệu trên Drive.</span>
+          </a>
+
+          <a href="projects/bai-5.html" class="rm-map-row reveal-block">
+            <span class="rm-map-id">BÀI 05</span>
+            <strong>AI Tạo sinh Sáng tạo Nội dung</strong>
+            <span>Kể chuyện bằng dữ liệu qua Infographic an toàn số, làm chủ 60% giá trị biên tập.</span>
+          </a>
+
+          <a href="projects/bai-6.html" class="rm-map-row reveal-block">
+            <span class="rm-map-id">BÀI 06</span>
+            <strong>Sử dụng AI Có Trách nhiệm</strong>
+            <span>Thực hành EDA bộ dữ liệu Telco Churn cùng Gemini có kiểm chứng Pandas Docs &amp; APA 7.</span>
+          </a>
+        </div>
+
+        <!-- Điều hướng Trang trước / Trang sau đồng bộ -->
+        <div class="ab-pager-bar" style="margin-top: 56px; max-width: 100%; padding: 0;">
+          <a href="projects.html" class="ab-pager-btn">
+            <span class="ab-pager-dir">← TRANG TRƯỚC</span>
+            <strong>Dự án (06)</strong>
+          </a>
+
+          <a href="index.html" class="ab-pager-btn">
+            <span class="ab-pager-dir">QUAY VỀ ⌂</span>
+            <strong>Trang chủ</strong>
+          </a>
+
+          <a href="summary.html" class="ab-pager-btn is-next-highlight">
+            <span class="ab-pager-dir">TRANG SAU →</span>
+            <strong>Tổng kết Dự án</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER (GIỮ NGUYÊN 100% TỪ INDEX.HTML) -->
+  <footer class="footer-lanyard" id="contact">
+    <div class="footer-grid-3">
+      <div class="footer-cell">
+        <div class="footer-cell-head">
+          <span>SITEMAP</span>
+          <span class="corner-sq" aria-hidden="true"></span>
+        </div>
+        <div class="footer-sitemap-cols">
+          <div class="footer-link-list">
+            <a href="index.html">Trang chủ</a>
+            <a href="about.html">About Me</a>
+            <a href="projects.html">Dự án (06)</a>
+            <a href="index.html#experience">Dự án thực tế</a>
+          </div>
+          <div class="footer-link-list">
+            <a href="roadmap.html">Data Roadmap</a>
+            <a href="summary.html">Tổng kết</a>
+            <a href="archive.html">Minh chứng PDF</a>
+            <a href="archive.html#references">Tham khảo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-cell">
+        <div class="footer-cell-head">
+          <span>DETAILS</span>
+          <span class="corner-sq" aria-hidden="true"></span>
+        </div>
+        <div class="footer-link-list">
+          <span>Lê Ngải Ly • MSSV: 26000326</span>
+          <span>Lớp K71 STEM Khoa học Dữ liệu</span>
+          <span>ĐH Khoa học Tự nhiên, ĐHQGHN</span>
+          <span>Hà Nội, Việt Nam</span>
+        </div>
+      </div>
+
+      <div class="footer-cell">
+        <div class="footer-cell-head">
+          <span>CONNECT</span>
+          <span class="corner-sq" aria-hidden="true"></span>
+        </div>
+        <div class="footer-link-list">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.kaggle.com/" target="_blank" rel="noopener">Kaggle ↗</a>
+          <a href="#top">Quay lại đầu trang ↑</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-band">
+      <div class="footer-giant-name">LÊ NGẢI LY</div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <span>© 2026 LÊ NGẢI LY</span>
+      <span>K71 STEM KHOA HỌC DỮ LIỆU</span>
+      <span>VNU1001 • DIGITAL PORTFOLIO</span>
+      <span>DESIGNED &amp; BUILT BY LÊ NGẢI LY</span>
+    </div>
+  </footer>
+
+  <!-- File JS dùng chung -->
+  <script src="script.js"></script>
+</body>
+</html>
